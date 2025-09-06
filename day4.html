@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Habiba's Portfolio</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to bottom, #0f0f0f, #1a1a1a);
+      color: #f1f1f1;
+      text-align: center;
+    }
+
+    /* NavBar */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 50px;
+      background: rgba(20, 20, 20, 0.9);
+      box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+      position: sticky;
+      top: 0;
+    }
+
+    nav .logo {
+      font-weight: bold;
+      color: #00eaff;
+      font-size: 18px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: #f1f1f1;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #00eaff;
+    }
+
+    .btn {
+      background: linear-gradient(90deg, #00eaff, #0077b6);
+      color: #fff;
+      padding: 8px 18px;
+      border-radius: 25px;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: linear-gradient(90deg, #0077b6, #00eaff);
+      transform: scale(1.05);
+    }
+
+    /* Hero Section */
+    .hero {
+      margin-top: 120px;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    .hero h2 {
+      font-size: 28px;
+      font-weight: normal;
+      margin-bottom: 10px;
+      color: #aaa;
+    }
+
+    .hero h1 {
+      font-size: 65px;
+      font-weight: bold;
+      color: #00eaff;
+      animation: glow 2s infinite alternate;
+    }
+
+    /* About Section */
+    .about {
+      margin: 80px auto;
+      max-width: 700px;
+      padding: 20px;
+    }
+
+    .about h2 {
+      font-size: 36px;
+      margin-bottom: 20px;
+      color: #00eaff;
+    }
+
+    .about p {
+      font-size: 18px;
+      line-height: 1.6;
+      color: #ddd;
+    }
+
+    /* Social Links */
+    .social {
+      margin: 50px 0;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .social a {
+      color: #00eaff;
+      font-size: 24px;
+      text-decoration: none;
+      transition: transform 0.3s;
+    }
+
+    .social a:hover {
+      transform: scale(1.2);
+      color: #0077b6;
+    }
+
+    /* Animations */
+    @keyframes fadeIn {
+      from {opacity: 0;}
+      to {opacity: 1;}
+    }
+
+    @keyframes glow {
+      from { text-shadow: 0 0 10px #00eaff; }
+      to { text-shadow: 0 0 25px #00eaff, 0 0 35px #0077b6; }
+    }
+  </style>
+  <!-- Font Awesome icons -->
+  <script src="https://kit.fontawesome.com/6dcf5f33f2.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+  <!-- NavBar -->
+  <nav>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Projects</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+    <a href="#" class="btn">Hire Me</a>
+  </nav>
+
+  <!-- Hero Section -->
+  <div class="hero">
+    <h2>Welcome to</h2>
+    <h1>Habiba’s Portfolio</h1>
+  </div>
+
+  <!-- About Section -->
+  <div class="about">
+    <h2>About Me</h2>
+    <p>
+     I'm Habiba Mohamed,Passionate and dedicated Artificial Intelligence student with hands-on experience in machine 
+      learning, data analysis, and research. Skilled in developing and evaluating AI models, Currently pursuing a B.Sc. in Artificial Intelligence at the Egyptian 
+      Russian University, with a strong interest in real-world applications of AI in areas such as 
+      computer vision and natural language processing. passionate about learning Flutter, Dart. Eager to join innovative AI-driven 
+      environments and contribute to impactful projects.
+    </p>
+  </div>
+
+  
+
+</body>
+</html>
